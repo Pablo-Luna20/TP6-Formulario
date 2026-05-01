@@ -13,7 +13,7 @@ boton.addEventListener("click", function() {
     } else if (email === "") {
         alert("Error: El correo es obligatorio.");
     } else {
-        alert("¡Registro exitoso para: " + nombre + " " + apellido + "!");
+        alert("¡Se registro correctamente: " + nombre + " " + apellido + "!");
     }
 });
 
